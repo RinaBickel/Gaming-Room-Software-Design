@@ -29,3 +29,7 @@ A big part of the project was not just asking what could be built, but what woul
 My Approach to Software Design:
 
 My approach was basically to break the problem apart before trying to solve all of it at once. I started with what the client needed, then worked through how the classes connected, what belonged on the client or server, and what platform made the most sense for running everything. I would use that same approach again. The UML diagrams and design patterns actually helped me slow down and think through how everything was supposed to connect before I started worrying about the code itself. Comparing the different platforms helped too because it brought up problems I probably would not have thought about until they were already causing issues. That made me realize how much easier it is to deal with those decisions during the design stage instead of trying to fix them after the application is already built.
+
+## Academic Background
+
+Completed as part of CS 230: Operating Platforms at Southern New Hampshire University (SNHU).
