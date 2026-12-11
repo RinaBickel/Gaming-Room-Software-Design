@@ -1,5 +1,5 @@
-# CS-230-Operating-Platforms
-CS 230 Operating Platforms portfolio featuring The Gaming Room software design project.
+## Software Requirements
+The Gaming Room software design project.
 
 The Gaming Room and Software Requirements:
 
